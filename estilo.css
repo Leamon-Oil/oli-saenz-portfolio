@@ -948,12 +948,11 @@ html, body {
 
     .mainscreen img {
         height: auto;
-        width: 56vw;
+        width: 60vw;
         max-width: 220px;
         margin-top: 0px;
         order: 2;
         margin-right: 150px;
-        margin-top: 50px;
     }
 
     .textmain {
@@ -977,7 +976,7 @@ html, body {
         align-items: start;
         gap: 14px;
         position: absolute;
-        margin-left: 30px;
+        margin-left: 20px;
         
     }
 
@@ -986,7 +985,6 @@ html, body {
         line-height: 28px;
         text-align: left;
         margin-bottom: 0;
-        margin-right: ;
         
         
     }
