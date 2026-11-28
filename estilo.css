@@ -1,15 +1,16 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-
 }
 
-body{
+html, body {
     font-family: "M PLUS Rounded 1c", sans-serif;
+    overflow-x: hidden;
+    max-width: 100%;
 }
 
-.topbar_bg{
+.topbar_bg {
     height: 8vh;
     background-color: #fed8ff;
     position: relative;
@@ -65,10 +66,9 @@ body{
     position: relative;
 }
 
-.mainscreen img{
+.mainscreen img {
     height: 91vh;
     margin-top: 2vh;
-
 }
 
 .textmain {
@@ -77,7 +77,7 @@ body{
     position: absolute;
 }
 
-.textmain h1{
+.textmain h1 {
     color: #f7ce72;
     font-weight: 800;
     font-size: 31vh;
@@ -93,7 +93,7 @@ body{
     margin-top: 2vh;
 }
 
-.subtxtmain h2{
+.subtxtmain h2 {
     color: #f7ce72;
     font-weight: 800;
     font-size: 21vh;
@@ -101,7 +101,7 @@ body{
     line-height: 19vh;
 }
 
-.subtxtmain h3{
+.subtxtmain h3 {
     color: #f7ce72;
     font-weight: 300;
     font-size: 15vh;
@@ -114,22 +114,19 @@ body{
     height: 100vh;
 }
 
-.Aboutme_content{
+.Aboutme_content {
     display: flex;
     flex-direction: row;
     justify-content: space-around;
     padding: 5vh;
-    
-
 }
 
 .soy_oli {
     color: #894485;
     width: 60vh;
-
 }
 
-.soy_oli div{
+.soy_oli div {
     display: flex;
     flex-direction: row;
     align-items: end;
@@ -140,7 +137,6 @@ body{
     font-weight: 500;
     font-size: 3vh;
     line-height: 4vh;
-
 }
 
 .soy_oli h3 {
@@ -148,14 +144,12 @@ body{
     font-weight: 400;
     font-size: 4vh;
     line-height: 4vh;
-
 }
 
 .soy_oli h2 {
     font-weight: 700;
     font-size: 8vh;
     line-height: 8vh;
-
 }
 
 .soy_oli p {
@@ -163,7 +157,6 @@ body{
     font-size: 3vh;
     line-height: 3.8vh;
     width: 70%;
-
 }
 
 .soy_oli img {
@@ -179,7 +172,7 @@ body{
 
 .tituloaboutme {
     display: flex;
-    flex-direction:row;
+    flex-direction: row;
     justify-content: end;
     margin-right: 5vh;
 }
@@ -203,7 +196,6 @@ body{
     align-items: center;
     margin-left: 7vh;
     margin-right: 7vh;
-
 }
 
 .textaboutme1 {
@@ -215,9 +207,6 @@ body{
     display: flex;
     flex-direction: column;
     justify-items: end;
-}
-
-.textaboutme2 {
     text-align: right;
 }
 
@@ -225,26 +214,22 @@ body{
     font-weight: 500;
     font-size: 8vh;
     line-height: 8vh;
-
 }
 
 .textoaboutme h2 {
     font-weight: 400;
     font-size: 5vh;
     line-height: 5vh;
-
 }
 
 .textoaboutme h3 {
     font-weight: 400;
     font-size: 3vh;
-
 }
 
 .textoaboutme h4 {
     font-weight: 300;
     font-size: 3vh;
-
 }
 
 #programas {
@@ -306,7 +291,7 @@ body{
 
 .WW_content {
     background-color: #63362a;
-    height:115.5vh;
+    height: 115.5vh;
 }
 
 .WW_content img {
@@ -314,7 +299,7 @@ body{
     margin-bottom: 0;
 }
 
-.labrats_head{
+.labrats_head {
     height: 25vh;
     display: flex;
     flex-direction: row;
@@ -344,7 +329,7 @@ body{
 
 .LR_content {
     background-color: #ffce43;
-    height:114.8vh;
+    height: 114.8vh;
 }
 
 .LR_content img {
@@ -352,7 +337,7 @@ body{
     margin-bottom: 0;
 }
 
-.scrapit_head{
+.scrapit_head {
     height: 25vh;
     display: flex;
     flex-direction: row;
@@ -380,7 +365,7 @@ body{
 
 .SI_content {
     background-color: #54a3da;
-    height:114.8vh;
+    height: 114.8vh;
 }
 
 .SI_content img {
@@ -420,7 +405,6 @@ body{
     visibility: visible;
     transform: translateY(0);
 }
-
 
 .Design3D_intro {
     height: 30vh;
@@ -480,10 +464,9 @@ body{
     display: flex;
     flex-direction: row;
     margin-top: 0;
-
 }
 
-.bottom_kuma img{
+.bottom_kuma img {
     height: 44.7vh;
     background-color: #977199;
 }
@@ -526,10 +509,9 @@ body{
     display: flex;
     flex-direction: row;
     margin-top: 0;
-
 }
 
-.bottom_eira img{
+.bottom_eira img {
     height: 44.7vh;
     background-color: #977199;
 }
@@ -572,10 +554,9 @@ body{
     display: flex;
     flex-direction: row;
     margin-top: 0;
-
 }
 
-.bottom_ST img{
+.bottom_ST img {
     height: 44.7vh;
     background-color: #977199;
 }
@@ -611,7 +592,6 @@ body{
 
 .WW_animation video {
     margin-left: 30vh;
-    
 }
 
 .wwa_text {
@@ -641,7 +621,6 @@ body{
 
 .LR_animation video {
     margin-left: 5vh;
-    
 }
 
 .lra_text {
@@ -670,7 +649,6 @@ body{
 
 .no_eyed_girl video {
     margin-left: 30vh;
-    
 }
 
 .neg_text {
@@ -700,7 +678,6 @@ body{
 
 .mermaid_sashimi video {
     margin-left: 5vh;
-    
 }
 
 .MMS_text {
@@ -730,7 +707,6 @@ body{
 
 .ronboto video {
     margin-left: 5vh;
-    
 }
 
 .rnb_text {
@@ -820,13 +796,20 @@ body{
 }
 
 .download-btn:hover {
-  background-color: #efc3f0;
+    background-color: #efc3f0;
 }
 
 .redes_2 {
     display: flex;
     flex-direction: row;
+    align-items: center;
     margin-top: 7vh;
+}
+
+.redes_2_icons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
 }
 
 .redes_2 svg {
@@ -891,7 +874,7 @@ body{
     height: 10vh;
     border-radius: 50%;
     border: none;
-    background-color: #894485; /* Change button background color here */
+    background-color: #894485;
     cursor: pointer;
     display: flex;
     align-items: center;
@@ -902,14 +885,530 @@ body{
 }
 
 .custom-play-btn:hover {
-    background-color: #a16292; /* Change hover color here */
+    background-color: #a16292;
 }
 
 .custom-play-btn svg {
     width: 5vh;
     height: 5.5vh;
-    fill: #fed8ff; /* Change play triangle color here */
-    margin-left: 2vhpx;
+    fill: #fed8ff;
+    margin-left: 0.4vh;
+}
+
+/* =========================================================
+   MOBILE NAVIGATION & RESPONSIVE LAYOUT (PHONES & TABLETS)
+   ========================================================= */
+@media (max-width: 768px) {
+    .topbar_bg {
+        height: auto;
+        padding: 10px 12px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .redes {
+        position: static;
+        height: auto;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .redes svg {
+        height: 26px;
+        width: 26px;
+        margin-left: 0;
+    }
+
+    .topbar {
+        margin-right: 0;
+        height: auto;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 6px 12px;
+    }
+
+    .topbartext {
+        margin-right: 0;
+        font-size: 13px;
+        font-weight: 700;
+        padding: 4px 6px;
+    }
+
+    /* Hero / Mainscreen */
+    .mainscreen {
+        height: auto;
+        min-height: 75vh;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        padding: 24px 18px 0;
+        text-align: center;
+    }
+
+    .mainscreen img {
+        height: auto;
+        width: 56vw;
+        max-width: 220px;
+        margin-top: 0px;
+        order: 2;
+        margin-right: 150px;
+        margin-top: 50px;
+    }
+
+    .textmain {
+        position: static;
+        margin-top: 0;
+        margin-left: 0;
+        order: 1;
+        width: 100%;
+    }
+
+    .textmain h1 {
+        font-size: 80px;
+        line-height: 78px;
+        text-align: center;
+    }
+
+    .subtxtmain {
+        margin-left: 0;
+        margin-top: 10px;
+        justify-content: center;
+        align-items: start;
+        gap: 14px;
+        position: absolute;
+        margin-left: 30px;
+        
+    }
+
+    .subtxtmain h3 {
+        font-size: 24px;
+        line-height: 28px;
+        text-align: left;
+        margin-bottom: 0;
+        margin-right: ;
+        
+        
+    }
+
+    .subtxtmain h2 {
+        font-size: 100px;
+        line-height: 90px;
+        text-align: right;
+        
+    }
+
+    /* About Me */
+    #About_me {
+        height: auto;
+    }
+
+    .Aboutme_content {
+        flex-direction: column;
+        padding: 28px 18px;
+        gap: 32px;
+    }
+
+    .soy_oli {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .soy_oli div {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .soy_oli h3 {
+        font-size: 20px;
+        line-height: 24px;
+    }
+
+    .soy_oli h2 {
+        font-size: 36px;
+        line-height: 38px;
+    }
+
+    .soy_oli h4 {
+        font-size: 15px;
+        line-height: 20px;
+    }
+
+    .soy_oli img {
+        height: auto;
+        width: 65%;
+        max-width: 250px;
+        margin: 14px 0;
+    }
+
+    .soy_oli p {
+        width: 100%;
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .info_oli {
+        width: 100%;
+    }
+
+    .tituloaboutme {
+        justify-content: center;
+        align-items: center;
+        margin-right: 0;
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+
+    .tituloaboutme img {
+        height: 64px;
+        width: auto;
+        margin-left: 0;
+    }
+
+    .tituloaboutme h1 {
+        font-size: 34px;
+        line-height: 36px;
+        text-align: left;
+    }
+
+    .textoaboutme {
+        flex-direction: column;
+        align-items: stretch;
+        margin-left: 0;
+        margin-right: 0;
+        gap: 24px;
+    }
+
+    .textaboutme1,
+    .textaboutme2 {
+        width: 100%;
+        text-align: left;
+        justify-items: start;
+        gap: 18px;
+    }
+
+    .textoaboutme h1 {
+        font-size: 26px;
+        line-height: 30px;
+        margin-bottom: 6px;
+    }
+
+    .textoaboutme h2 {
+        font-size: 19px;
+        line-height: 24px;
+    }
+
+    .textoaboutme h3,
+    .textoaboutme h4 {
+        font-size: 15px;
+        line-height: 21px;
+    }
+
+    #programas {
+        margin-left: 0;
+        margin-top: 10px;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    #programas img {
+        height: 44px;
+        margin-left: 0;
+    }
+
+    /* Section Banners */
+    .branding_intro,
+    .Design3D_intro,
+    .Animation_intro,
+    .Contacto_intro {
+        height: auto;
+        padding: 24px 18px;
+    }
+
+    .branding_intro h1,
+    .Design3D_intro h1,
+    .Animation_intro h1,
+    .Contacto_intro h1 {
+        font-size: 42px;
+        line-height: 44px;
+        margin-left: 0;
+        margin-top: 0;
+    }
+
+    /* Branding */
+    .wildwiskers_head,
+    .labrats_head,
+    .scrapit_head {
+        height: auto;
+        flex-direction: column;
+        padding: 20px 18px;
+        gap: 14px;
+        text-align: center;
+    }
+
+    .wildwiskers_head img,
+    .labrats_head img,
+    .scrapit_head img {
+        height: auto;
+        width: 140px;
+        margin-left: 0;
+    }
+
+    .WWh_text,
+    .LRh_text,
+    .SIh_text {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .WWh_text p,
+    .LRh_text p,
+    .SIh_text p {
+        font-size: 15px;
+        line-height: 22px;
+    }
+
+    .LRh_text p {
+        padding: 12px;
+    }
+
+    .WW_content,
+    .LR_content,
+    .SI_content {
+        height: auto;
+    }
+
+    .WW_content img,
+    .LR_content img,
+    .SI_content img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* 3D Design */
+    .D3D_content {
+        height: auto;
+        padding-bottom: 24px;
+    }
+
+    .top_kuma,
+    .top_eira,
+    .top_ST {
+        height: auto;
+        flex-direction: column;
+    }
+
+    .kuma_text,
+    .eira_text,
+    .ST_text {
+        padding: 20px 18px;
+        margin-right: 0;
+    }
+
+    .kuma_text h1,
+    .eira_text h1,
+    .ST_text h1 {
+        font-size: 38px;
+        line-height: 40px;
+    }
+
+    .kuma_text h2,
+    .eira_text h2,
+    .ST_text h2 {
+        font-size: 20px;
+        line-height: 26px;
+        margin-bottom: 8px;
+    }
+
+    .kuma_text p,
+    .eira_text p,
+    .ST_text p {
+        font-size: 15px;
+        line-height: 22px;
+    }
+
+    .top_kuma img,
+    .top_eira img,
+    .top_ST img {
+        width: 100%;
+        height: auto;
+    }
+
+    .bottom_kuma,
+    .bottom_eira,
+    .bottom_ST {
+        flex-direction: column;
+    }
+
+    .bottom_kuma img,
+    .bottom_eira img,
+    .bottom_ST img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Animation */
+    .Animation_content {
+        height: auto;
+        padding: 20px 18px 36px;
+        display: flex;
+        flex-direction: column;
+        gap: 36px;
+    }
+
+    .WW_animation,
+    .LR_animation,
+    .no_eyed_girl,
+    .mermaid_sashimi,
+    .ronboto {
+        height: auto;
+        flex-direction: column;
+        align-items: stretch;
+        padding-inline: 0;
+        padding-left: 0;
+        padding-right: 0;
+        gap: 16px;
+    }
+
+    .wwa_text,
+    .lra_text,
+    .neg_text,
+    .MMS_text,
+    .rnb_text {
+        width: 100%;
+    }
+
+    .wwa_text h1,
+    .lra_text h1,
+    .neg_text h1,
+    .MMS_text h1,
+    .rnb_text h1 {
+        font-size: 28px;
+        line-height: 32px;
+        margin-bottom: 6px;
+    }
+
+    .wwa_text h2,
+    .lra_text h2,
+    .neg_text h2,
+    .MMS_text h2,
+    .rnb_text h2 {
+        font-size: 15px;
+        line-height: 22px;
+    }
+
+    .video-wrapper,
+    .video-wrapper.vid-wide,
+    .video-wrapper.vid-compact {
+        width: 100%;
+        height: auto;
+        margin-left: 0;
+    }
+
+    .video-wrapper video,
+    .WW_animation video,
+    .LR_animation video,
+    .no_eyed_girl video,
+    .mermaid_sashimi video,
+    .ronboto video {
+        width: 100%;
+        height: auto;
+        margin-left: 0 !important;
+        border-radius: 16px;
+    }
+
+    .custom-play-btn {
+        width: 60px;
+        height: 60px;
+    }
+
+    .custom-play-btn svg {
+        width: 28px;
+        height: 30px;
+    }
+
+    /* Contact */
+    .top_contacto {
+        height: auto;
+        flex-direction: column;
+        padding: 28px 18px;
+        gap: 16px;
+        text-align: center;
+    }
+
+    .top_contacto h1 {
+        font-size: 40px;
+        line-height: 44px;
+    }
+
+    .top_contacto img {
+        height: auto;
+        width: 55vw;
+        max-width: 220px;
+    }
+
+    .fade_contacto {
+        height: 60px;
+        min-height: 0;
+    }
+
+    .bottom_contacto {
+        height: auto;
+        padding: 24px 18px 40px;
+        text-align: center;
+    }
+
+    .download-btn {
+        width: 100%;
+        max-width: 320px;
+        height: 52px;
+        font-size: 20px;
+        margin-top: 12px;
+    }
+
+    .redes_2 {
+        flex-direction: column;
+        margin-top: 28px;
+        gap: 10px;
+    }
+
+    .redes_2 h1 {
+        font-size: 24px;
+    }
+
+    .redes_2_icons {
+        gap: 18px;
+        justify-content: center;
+    }
+
+    .redes_2 svg {
+        height: 36px;
+        width: 36px;
+        margin-left: 0;
+    }
+
+    .redes_2 h2 {
+        font-size: 20px;
+        margin-inline: 0;
+    }
+
+    .bottom_contacto h3 {
+        margin-top: 28px;
+        font-size: 13px;
+        line-height: 19px;
+    }
+
+    #floating-btn {
+        bottom: 16px;
+        right: 16px;
+        padding: 10px 14px;
+        font-size: 14px;
+    }
 }
 
 
